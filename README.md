@@ -70,13 +70,9 @@ The compiled executable will appear inside the `dist/` folder.
 
 ---
 
-## live preview
+<img width="1918" height="1078" alt="Screenshot 2026-12-29 132243" src="https://github.com/user-attachments/assets/3c373b31-0d13-4a1e-8ce3-080503e1e3a2" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-29 132218" src="https://github.com/user-attachments/assets/88a52bdc-447c-475f-b56e-130e4e5fa166" />
 
-https://github.com/user-attachments/assets/c986750e-1bcc-4737-92ad-3b48b360f4ee
-
-## code preview
-
-https://github.com/user-attachments/assets/2abbd25a-5c18-44ef-84fc-6be55c884cb1 
 
 ## 🤝 Contributing
 
