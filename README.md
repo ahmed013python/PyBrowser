@@ -74,6 +74,10 @@ The compiled executable will appear inside the `dist/` folder.
 
 https://github.com/user-attachments/assets/c986750e-1bcc-4737-92ad-3b48b360f4ee
 
+## code preview
+
+https://github.com/user-attachments/assets/2abbd25a-5c18-44ef-84fc-6be55c884cb1
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to fork the repository and submit a Pull Request.
