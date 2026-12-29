@@ -1,16 +1,6 @@
 <img width="1254" height="1254" alt="Glossy Blue and Yellow Chrome-Style Emblem" src="https://github.com/user-attachments/assets/6c497760-02f7-4e7d-8b1b-5caa2089a2db" />
 ## PyBrowser
 
-Python 
-<img width="100" height="100" alt="pythonOrg" src="https://github.com/user-attachments/assets/3c925cc1-c22c-4ff0-9cc5-e38c3b28fcf8" />
-<br>
-PyQt6 
-<img width="587" height="260" alt="Screenshot 2026-12-29 125657" src="https://github.com/user-attachments/assets/e3e12ae7-1c08-4da5-b954-415b80ce581c" />
-<br>
-License 
-<img width="96" height="96" alt="icons8-license-96" src="https://github.com/user-attachments/assets/f95392ba-cb35-4089-9233-472c5b8e7728" />
-
-
 **PyBrowser** is a fast, lightweight, and privacy-focused open-source web browser built entirely with Python. Designed with the iconic Python color palette (Blue & Yellow), it combines modern Chromium rendering power with built-in security defaults.
 
 ---
@@ -80,6 +70,10 @@ The compiled executable will appear inside the `dist/` folder.
 
 ---
 
+## live preview
+
+https://github.com/user-attachments/assets/c986750e-1bcc-4737-92ad-3b48b360f4ee
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to fork the repository and submit a Pull Request.
@@ -89,6 +83,7 @@ Contributions, issues, and feature requests are welcome! Feel free to fork the r
 - [ ] Bookmarks Bar
 - [ ] Incognito / Private Mode
 - [ ] Built-in Ad & Tracker Blocker
+- [ ] Dev Tools
 
 ---
 
